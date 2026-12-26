@@ -5,7 +5,7 @@
     <link>https://aethernet65535.github.io</link>
     <description>Free LWN.net articles, published after the 14-day paywall grace period.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 22:48:08 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:44:10 +0000</lastBuildDate>
     <atom:link href="https://aethernet65535.github.io/lwn-free.xml" rel="self" type="application/rss+xml"/>
     <ttl>1440</ttl>
     <item>
@@ -105,13 +105,6 @@
       <guid isPermaLink="true">https://lwn.net/Articles/1108358/</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <description>DNF4 and modularity slated to go away in Fedora 46</description>
-    </item>
-    <item>
-      <title>Tainting (or not) on manual driver binding</title>
-      <link>https://lwn.net/Articles/1103714/</link>
-      <guid isPermaLink="true">https://lwn.net/Articles/1103714/</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Tainting (or not) on manual driver binding</description>
     </item>
   </channel>
 </rss>
