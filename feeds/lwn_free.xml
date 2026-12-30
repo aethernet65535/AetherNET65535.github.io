@@ -5,9 +5,16 @@
     <link>https://aethernet65535.github.io</link>
     <description>Free LWN.net articles, published after the 14-day paywall grace period.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 01:48:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:33:12 +0000</lastBuildDate>
     <atom:link href="https://aethernet65535.github.io/lwn-free.xml" rel="self" type="application/rss+xml"/>
     <ttl>1440</ttl>
+    <item>
+      <title>Late-bound argument defaults for Python</title>
+      <link>https://lwn.net/Articles/1112333/</link>
+      <guid isPermaLink="true">https://lwn.net/Articles/1112333/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Late-bound argument defaults for Python</description>
+    </item>
     <item>
       <title>Cancellation support in BPF</title>
       <link>https://lwn.net/Articles/1112695/</link>
