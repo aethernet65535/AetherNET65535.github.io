@@ -5,7 +5,7 @@
     <link>https://aethernet65535.github.io/</link>
     <description>Liew Rui Yan</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://aethernet65535.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <ttl>1440</ttl>
     <item>
@@ -13,7 +13,7 @@
       <link>https://aethernet65535.github.io/cn-about-me.html</link>
       <guid isPermaLink="true">https://aethernet65535.github.io/cn-about-me.html</guid>
       <pubDate>Tue, 24 Mar 2026 00:00:00 +0000</pubDate>
-      <atom:updated>2026-12-18T00:00:00Z</atom:updated>
+      <atom:updated>2027-01-01T00:00:00Z</atom:updated>
       <category>life</category>
       <description><![CDATA[<pre><code>刘睿彦 Liew Rui Yan
 ===================
@@ -39,8 +39,6 @@
 
 我最近正在尝试找 Linux-MM 的 Patch 来 Review————当然只是练习，大概率不会真的去回复。我想通过这样更加了解 Linux。我目前正在 Review 的 Patch [2]是关于 ZRAM 的。所以，我因此得去学习 SWAP 和 ZRAM。SWAP 我之前有粗略地理解过，不过现在基本都得重学了。
 
-如果在学习 SWAP 和 ZRAM 时有些累了，我也会去 Review 一下 LLM 给我写的 Android App 的 Patch，确认实现了我的需求，并且没有看起来有问题的代码。
-
 我关注的其他 RSS Feed
 ---------------------
 
@@ -66,7 +64,7 @@
 ----
 
 [1] https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/log/?qt=author&amp;q=Liew+Rui+Yan
-[2] https://lore.kernel.org/linux-mm/20261211072047.1868714-1-chenhongfeng0212@gmail.com
+[2] https://lore.kernel.org/linux-mm/20261211163954.2782889-1-yosry@kernel.org
 </code></pre>]]></description>
       <content:encoded><![CDATA[<pre><code>刘睿彦 Liew Rui Yan
 ===================
@@ -92,8 +90,6 @@
 
 我最近正在尝试找 Linux-MM 的 Patch 来 Review————当然只是练习，大概率不会真的去回复。我想通过这样更加了解 Linux。我目前正在 Review 的 Patch [2]是关于 ZRAM 的。所以，我因此得去学习 SWAP 和 ZRAM。SWAP 我之前有粗略地理解过，不过现在基本都得重学了。
 
-如果在学习 SWAP 和 ZRAM 时有些累了，我也会去 Review 一下 LLM 给我写的 Android App 的 Patch，确认实现了我的需求，并且没有看起来有问题的代码。
-
 我关注的其他 RSS Feed
 ---------------------
 
@@ -119,7 +115,7 @@
 ----
 
 [1] https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/log/?qt=author&amp;q=Liew+Rui+Yan
-[2] https://lore.kernel.org/linux-mm/20261211072047.1868714-1-chenhongfeng0212@gmail.com
+[2] https://lore.kernel.org/linux-mm/20261211163954.2782889-1-yosry@kernel.org
 </code></pre>]]></content:encoded>
     </item>
     <item>

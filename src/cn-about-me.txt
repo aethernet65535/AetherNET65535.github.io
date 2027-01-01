@@ -26,9 +26,6 @@
 是关于 ZRAM 的。所以，我因此得去学习 SWAP 和 ZRAM。SWAP 我之前有粗略地理
 解过，不过现在基本都得重学了。
 
-如果在学习 SWAP 和 ZRAM 时有些累了，我也会去 Review 一下 LLM 给我写的
-Android App 的 Patch，确认实现了我的需求，并且没有看起来有问题的代码。
-
 
 我关注的其他 RSS Feed
 ---------------------
@@ -58,4 +55,4 @@ Android App 的 Patch，确认实现了我的需求，并且没有看起来有�
 ----
 
 [1] https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/log/?qt=author&q=Liew+Rui+Yan
-[2] https://lore.kernel.org/linux-mm/20261211072047.1868714-1-chenhongfeng0212@gmail.com
+[2] https://lore.kernel.org/linux-mm/20261211163954.2782889-1-yosry@kernel.org
