@@ -67,3 +67,10 @@ title = "为快乐而游戏"
 date = "2026-12-17"
 updated = "2026-12-17"
 tags = ["life", "games"]
+
+[[artticles]]
+name = "cn-2026-report"
+title = "2026 年终总结：幻想与贡献"
+date = "2027-01-01"
+updated = "2027-01-01"
+tags = ["life", "share"]
